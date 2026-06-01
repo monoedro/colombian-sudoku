@@ -1,0 +1,48 @@
+# Source: https://puzzling.stackexchange.com/questions/127620/mini-spiral-colombian-sudoku
+
+givens:
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . 9 4 7 2 . . .
+. . . . . 6 . . .
+. . . 1 6 5 . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+
+reference:
+4 6 2 5 5 8 8 6 7
+5 3 5 4 8 9 2 7 3
+9 7 . . . . . 4 7
+5 1 7 4 8 5 . 8 6
+2 8 . . . 7 . 8 8
+2 8 . 1 8 8 . 4 2
+6 8 . . . . . 2 9
+7 5 2 9 3 7 8 2 8
+4 5 7 5 6 6 6 4 5
+
+row_matches: 4 3 2 4 2 3 2 4 1
+col_matches: 4 4 1 4 0 3 1 3 5
+
+groups:
+A A B B C C C C C
+A A A B C B B C E
+A F A B B B C C E
+A F G G B G E E E
+A F F G G G E E H
+F F F G I G G E H
+F D D I I I H E H
+F D I I D I H H H
+D D D D D I I H H
+
+groups:
+. . . . . . . . K
+. J J J . . . K .
+. J J J . . K . .
+. J J J . K . . .
+. . . . K . . . .
+. . . K . L L L .
+. . K . . L L L .
+. K . . . L L L .
+K . . . . . . . .
